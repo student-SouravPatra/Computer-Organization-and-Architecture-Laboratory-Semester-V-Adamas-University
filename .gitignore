@@ -12,3 +12,6 @@
 .DS_Store
 Thumbs.db
 
+# Original source archive; canonical extracted assets are tracked under assets/
+COA-Images.zip
+

@@ -131,11 +131,13 @@ The testbench entity and source filenames follow a consistent pattern for each e
 
 GHDL was not detected in the implementation environment; therefore no successful simulation result is claimed by this repository.
 
-## Complete Laboratory PDF
+## Laboratory Record
 
-The original computer-typed laboratory record is preserved unchanged:
+The original computer-typed laboratory record is preserved unchanged.
 
-[Download the complete COA Laboratory PDF](docs/COA-Lab-Typed.pdf)
+- [View Laboratory Record](docs/COA-Lab-Typed.pdf)
+- [Download Laboratory Record](https://raw.githubusercontent.com/student-SouravPatra/Computer-Organization-and-Architecture-Laboratory-Semester-V-Adamas-University/main/docs/COA-Lab-Typed.pdf)
+- [Markdown Laboratory Preview](experiments/01-and-gate/README.md)
 
 ## Learning Outcomes
 
