@@ -1,0 +1,14 @@
+# Build products
+*.cf
+*.vcd
+*.fst
+*.ghw
+*.o
+*.out
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

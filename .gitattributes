@@ -1,0 +1,7 @@
+* text=auto
+*.pdf binary
+*.png binary
+*.zip binary
+*.vhd text eol=crlf
+*.md text eol=crlf
+
