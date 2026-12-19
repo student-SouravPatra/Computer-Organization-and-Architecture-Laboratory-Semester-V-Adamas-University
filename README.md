@@ -136,7 +136,7 @@ GHDL was not detected in the implementation environment; therefore no successful
 The original computer-typed laboratory record is preserved unchanged.
 
 - [View Laboratory Record](docs/COA-Lab-Typed.pdf)
-- [Download Laboratory Record](https://raw.githubusercontent.com/student-SouravPatra/Computer-Organization-and-Architecture-Laboratory-Semester-V-Adamas-University/main/docs/COA-Lab-Typed.pdf)
+- [Download Laboratory Record](https://github.com/student-SouravPatra/Computer-Organization-and-Architecture-Laboratory-Semester-V-Adamas-University/raw/refs/heads/main/docs/COA-Lab-Typed.pdf)
 - [Markdown Laboratory Preview](experiments/01-and-gate/README.md)
 
 ## Learning Outcomes
