@@ -73,7 +73,6 @@ The implementation emphasizes clear entity declarations, synthesizable dataflow 
 ├── README.md
 ├── .gitignore
 ├── .gitattributes
-├── COA-Images.zip
 ├── docs/
 │   └── COA-Lab-Typed.pdf
 ├── assets/
